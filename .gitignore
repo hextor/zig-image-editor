@@ -1,0 +1,11 @@
+# Zig build artifacts
+.zig-cache/
+zig-out/
+zig-cache/
+
+# Generated Swift UI helper artifacts
+swiftui_gui_main.swift
+swiftui_gui_app
+
+*.png
+.DS_Store

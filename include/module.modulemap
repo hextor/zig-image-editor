@@ -1,0 +1,4 @@
+module ZigImageOps [system] {
+  header "zig_image_ops.h"
+  export *
+}
